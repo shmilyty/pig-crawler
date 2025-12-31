@@ -19,7 +19,7 @@ pip install requests pandas matplotlib seaborn plotly
 
 在 https://www.pighub.top/all 打开开发人员工具的 Network 页面，刷新原网页会出现一个叫 `all-image` 的 fetch，右击后面形如 `all.js?v=...` 的部分，选择 复制-以 cUrl(Bash) 形式复制。
 
-将复制的内容粘贴到 https://curlconverter.com/，会生成一个 Python 代码，形如下面这样：
+将复制的内容粘贴到 https://curlconverter.com/ ，会生成一个 Python 代码，形如下面这样：
 
 ```python
 cookies = {

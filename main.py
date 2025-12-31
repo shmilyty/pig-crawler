@@ -8,33 +8,7 @@ import plotly.express as px
 
 
 # paste your cURL script here(include the request line)
-import requests
 
-cookies = {
-    'cf_clearance': 'nHcCOHtvegSR7Q7kLG.DAtZ6TFll3wucqsVTsK6RV6s-1766320052-1.2.1.1-22SEZrWHS9TJuuWTQvAsf9aHmhVPvnN6qUjx73YWsJckhrPZcdtx0x_dbB3YfyJI_HzdoQjYmf5yiQMMescgXG03UP6qj9G1Ep5Za4qyxbGaqI7k_oFV87cDMr4nqVDWOBoaK3pACoHFJmuNVTaRH7jpJvLazHMuHCRxwYlWrYg5Jp8PeycmK8xy0DWg_K.bZxgfkP1Pb5U0EqED99zUgOvuSVVY7i4VIx.CRqe0UmE',
-    'acw_tc': '3cbc600717671539346553074ef258c77166c75fa2ed267ad2a67e4c39',
-    'cdn_sec_tc': '3cbc600717671539346553074ef258c77166c75fa2ed267ad2a67e4c39',
-}
-
-headers = {
-    'Accept': '*/*',
-    'Accept-Language': 'zh-GB,zh;q=0.9,en-CN;q=0.8,en;q=0.7,zh-CN;q=0.6',
-    'Cache-Control': 'no-cache',
-    'Connection': 'keep-alive',
-    'Pragma': 'no-cache',
-    'Referer': 'https://www.pighub.top/all',
-    'Sec-Fetch-Dest': 'empty',
-    'Sec-Fetch-Mode': 'cors',
-    'Sec-Fetch-Site': 'same-origin',
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36',
-    'sec-ch-ua': '"Google Chrome";v="143", "Chromium";v="143", "Not A(Brand";v="24"',
-    'sec-ch-ua-mobile': '?0',
-    'sec-ch-ua-platform': '"Windows"',
-    # 'Cookie': 'cf_clearance=nHcCOHtvegSR7Q7kLG.DAtZ6TFll3wucqsVTsK6RV6s-1766320052-1.2.1.1-22SEZrWHS9TJuuWTQvAsf9aHmhVPvnN6qUjx73YWsJckhrPZcdtx0x_dbB3YfyJI_HzdoQjYmf5yiQMMescgXG03UP6qj9G1Ep5Za4qyxbGaqI7k_oFV87cDMr4nqVDWOBoaK3pACoHFJmuNVTaRH7jpJvLazHMuHCRxwYlWrYg5Jp8PeycmK8xy0DWg_K.bZxgfkP1Pb5U0EqED99zUgOvuSVVY7i4VIx.CRqe0UmE; acw_tc=3cbc600717671539346553074ef258c77166c75fa2ed267ad2a67e4c39; cdn_sec_tc=3cbc600717671539346553074ef258c77166c75fa2ed267ad2a67e4c39',
-}
-
-response = requests.get('https://www.pighub.top/api/all-images', cookies=cookies, headers=headers)
-print()
 # end here
 
 
